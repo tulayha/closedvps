@@ -80,7 +80,7 @@ export const pages = [
       "Why Hetzner shows CX23, CAX11 and its other cost-optimized servers as unavailable, what the in-stock plans cost instead, and how to buy one the minute it's back.",
     llms: "why CX and CAX types show unavailable since June 2026, what in-stock plans cost, and buying one when it's back",
     published: "2026-11-20",
-    modified: "2026-11-20",
+    modified: "2026-12-01",
   },
 ];
 
